@@ -8,5 +8,4 @@ env/
 
 # testing
 test.py
-config.bat
 node_modules
